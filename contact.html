@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Web Coffee ဆိုင် ကိုဆက်သွယ်ရန်</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@100..900&family=Playwrite+CA+Guides&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html" >Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="contact.html" aria-current="page">ဆက်သွယ်ရန်</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="card">
+      <address>
+        Bankok City
+        <br>
+        Email: <a href="popooo888@gmail.com">your@Email.com</a>
+      </address>
+    </section>
+    <section class="card">
+      <h2>ဆိုင်တည်နေရာ</h2>
+      <p>ဘန်ကောက်မြို့</p>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3876.724648697208!2d100.4752!3d13.674499999999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTPCsDQwJzI4LjIiTiAxMDDCsDI4JzMwLjciRQ!5e0!3m2!1sen!2sth!4v1797281412327!5m2!1sen!2sth" width="300" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </section>
+    <section id="messages" class="card">
+      <form>
+        <p>
+          <label for="name">နာမည်</label>
+          <br>
+          <input type="text" id="name" name="name" placeholder="ကိုယ့်နာမည်"  required>
+        </p>
+      
+        <p>
+          <label for="email">Email</label><br>
+          <input type="email" id="email" name="email" placeholder="you@gmail.com" required>
+        </p>
+        <p>
+          <label for="topic">ဘာအကြောင်းလဲ</label><br>
+          <select id="topic" name="topic">
+            <option>မေးခွန်း </option>
+            <option>အလုပ်အကြောင်း</option>
+            <option>တခြား</option>
+          </select>
+        </p>
+        <p>
+          <label for="msg">စာ</label><br>
+          <textarea id="msg" name="message" rows="4" required></textarea>
+        </p>
+        <button type="submit">စာပို့ရန်</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Kyaw Coffee</p>
+  </footer>
+</body>
+
+</html>
